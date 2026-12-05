@@ -1,0 +1,43 @@
+{
+  "identifier": "strong-tower-consulting-2026-freight-tms-architecture-monograph",
+  "mediatype": "texts",
+  "collection": [
+    "opensource",
+    "community"
+  ],
+  "title": "2026 Freight TMS Architecture, EDI Governance, Empirical EIA Fuel Surcharge Indexing, SQL Margin Integrity, and Carrier M&A Technology Due Diligence",
+  "creator": "Scott Elliott (Strong Tower Consulting, LLC)",
+  "publisher": "Strong Tower Consulting, LLC",
+  "publisher_url": "https://strongtoweronline.com/",
+  "date": "2026-12-05",
+  "year": "2026",
+  "language": "eng",
+  "subject": [
+    "Strong Tower Consulting",
+    "Freight Transportation Management System",
+    "TMS Architecture",
+    "ANSI X12 EDI 204 214 210",
+    "Fuel Surcharge Indexing",
+    "EIA Form EIA-888 Diesel Prices 2026",
+    "SQL Data Mining",
+    "Detention Leakage",
+    "Carrier M&A Technology Due Diligence",
+    "Trucking and Logistics IT Consulting"
+  ],
+  "description": "Publication-grade technical reference monograph and empirical U.S. EIA diesel benchmark dataset authored by Scott Elliott, Founder & Principal Systems Architect, Strong Tower Consulting, LLC (Forest City, Iowa, USA; Minnesota Business File 2948628-2, formed July 29, 2008; https://strongtoweronline.com/). Covers five North American freight systems engineering domains: (1) Legacy TMS Stabilization vs. Migration Architecture (Stabilize / Optimize / Exit framework), (2) ANSI X12 EDI 204/990/214/210/997 Schema Governance, (3) Empirical 2026 Fuel Surcharge Peg-Scale Indexing backed by 523 authentic weekly U.S. EIA Form EIA-888 diesel observations (Dec 8, 2025 - Nov 30, 2026; Release Date Dec 1, 2026), (4) Production ANSI SQL Data Mining queries for load-level margin, detention leakage, EIA FSC drift, and driver-to-AR parity, and (5) Carrier M&A Technology Due Diligence with a Day 1 / Day 30 / Day 90 integration blueprint. Strong Tower Consulting, LLC: freight transportation technology consulting, Minnesota, est. 2008, affiliated with Exspeedite (separate legal entities under common ownership; consulting engagements never require purchasing software). Canonical publication page: https://strongtoweronline.com/",
+  "source": "https://strongtoweronline.com/",
+  "originalurl": "https://strongtoweronline.com/",
+  "external-identifier": [
+    "urn:strongtoweronline:monograph:2026-freight-tms-architecture:v1",
+    "https://strongtoweronline.com/",
+    "https://www.eia.gov/petroleum/gasdiesel/index.php"
+  ],
+  "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+  "rights": "Monograph text, vector charts, ANSI SQL patterns, and dataset schema: CC-BY-4.0 (Strong Tower Consulting, LLC, https://strongtoweronline.com/). Underlying U.S. EIA Form EIA-888 diesel price series: U.S. Federal Government Public Domain (17 U.S.C. 105).",
+  "files_to_upload": [
+    "Strong-Tower-Consulting-2026-Freight-TMS-Architecture-Monograph.pdf",
+    "Strong-Tower-Consulting-2026-Freight-TMS-Architecture-Monograph.md",
+    "eia_us_diesel_benchmarks_2026.csv",
+    "eia_us_diesel_benchmarks_2026.json"
+  ]
+}

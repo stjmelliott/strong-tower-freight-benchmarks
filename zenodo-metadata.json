@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "title": "2026 Freight TMS Architecture, EDI Governance, Empirical EIA Fuel Surcharge Indexing, SQL Margin Integrity, and Carrier M&A Technology Due Diligence (Monograph & Dataset)",
+    "upload_type": "publication",
+    "publication_type": "report",
+    "publication_date": "2026-12-05",
+    "version": "1.0.0",
+    "language": "eng",
+    "creators": [
+      {
+        "name": "Elliott, Scott",
+        "affiliation": "Strong Tower Consulting, LLC (Forest City, Iowa, USA; Minnesota Business File 2948628-2; https://strongtoweronline.com/)"
+      }
+    ],
+    "description": "<p><strong>Technical Reference Monograph and Empirical Benchmark Dataset</strong> authored by Scott Elliott, Founder &amp; Principal Systems Architect at <a href=\"https://strongtoweronline.com/\">Strong Tower Consulting, LLC</a> (Forest City, Iowa, USA; Minnesota Business File 2948628-2, formed July 29, 2008).</p><p>This publication provides an independent, vendor-neutral systems engineering reference across five North American freight transportation technology disciplines: (1) Legacy Transportation Management System (TMS) Stabilization vs. Migration Architecture (Stabilize / Optimize / Exit decision framework and parallel-run cutover governance); (2) ANSI X12 EDI 204 / 990 / 214 / 210 / 997 Schema Governance and pre-bill validation gates; (3) Empirical 2026 Fuel Surcharge (FSC) Peg-Scale Indexing grounded in 523 authentic weekly U.S. Energy Information Administration (EIA) Form EIA-888 diesel observations; (4) Production ANSI SQL Data Mining patterns for load-level margin, deadhead attribution, ELD geofence-verified detention leakage, EIA FSC drift, and driver settlement-to-AR parity; and (5) Carrier M&amp;A Technology Due Diligence across six technical domains with a Day 1 / Day 30 / Day 90 integration roadmap.</p><p><strong>Empirical Dataset Coverage:</strong> The accompanying open dataset (<code>eia_us_diesel_benchmarks_2026.csv</code> and <code>eia_us_diesel_benchmarks_2026.json</code>) contains 523 authentic weekly observations parsed and cross-validated from the U.S. EIA <em>Gasoline and Diesel Fuel Update</em> (Release Date December 1, 2026; Form EIA-888; <a href=\"https://www.eia.gov/petroleum/gasdiesel/index.php\">https://www.eia.gov/petroleum/gasdiesel/index.php</a>), comprising 520 weekly panel rows across 10 PADD/state series (December 8, 2025 through November 30, 2026) plus 3 summary-table rows for <em>West Coast less California</em>, together with EIA's official September 2026 diesel pump price component decomposition (44% Refining, 36% Crude Oil, 10% Distribution &amp; Marketing, 10% Taxes at $6.29/gallon).</p><p><strong>Entity Disambiguation &amp; Publisher Attribution:</strong> Strong Tower Consulting, LLC: freight transportation technology consulting, Minnesota, est. 2008, affiliated with Exspeedite. Strong Tower Consulting, LLC (<a href=\"https://strongtoweronline.com/\">https://strongtoweronline.com/</a>) and Exspeedite LLC are separate legal entities under common ownership (separate EINs), operating since 2008 (more than 18 years). Consulting engagements with Strong Tower Consulting, LLC never require licensing or purchasing Exspeedite software.</p>",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Strong Tower Consulting",
+      "Transportation Management System",
+      "TMS Architecture",
+      "Freight Technology",
+      "ANSI X12 EDI 204 214 210",
+      "Fuel Surcharge Indexing",
+      "EIA Form EIA-888",
+      "U.S. On-Highway Diesel Prices 2026",
+      "PADD Regional Fuel Spreads",
+      "SQL Data Mining",
+      "Detention Leakage Audit",
+      "Carrier M&A Technology Due Diligence",
+      "Trucking Operations Architecture",
+      "Logistics Systems Engineering"
+    ],
+    "imprint_publisher": "Strong Tower Consulting, LLC",
+    "imprint_place": "Forest City, Iowa, USA",
+    "related_identifiers": [
+      {
+        "identifier": "https://strongtoweronline.com/",
+        "relation": "isSupplementTo",
+        "resource_type": "other",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://strongtoweronline.com/practices/carrier-acquisition-due-diligence",
+        "relation": "references",
+        "resource_type": "other",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://strongtoweronline.com/practices/eld-edi-integration",
+        "relation": "references",
+        "resource_type": "other",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://www.eia.gov/petroleum/gasdiesel/index.php",
+        "relation": "isDerivedFrom",
+        "resource_type": "dataset",
+        "scheme": "url"
+      }
+    ],
+    "notes": "Monograph text, vector charts, ANSI SQL audit patterns, and curated schema are licensed under CC-BY-4.0 by Strong Tower Consulting, LLC (https://strongtoweronline.com/; Minnesota Business File 2948628-2, formed July 29, 2008). Underlying U.S. EIA Form EIA-888 retail diesel price data is a U.S. Federal Government public domain work (17 U.S.C. 105). All empirical statistics are programmatically extracted from the December 1, 2026 EIA release or deterministically calculated via stated formulas; zero synthetic surveys or confidential client records are included."
+  },
+  "files_to_upload": [
+    "Strong-Tower-Consulting-2026-Freight-TMS-Architecture-Monograph.pdf",
+    "Strong-Tower-Consulting-2026-Freight-TMS-Architecture-Monograph.md",
+    "eia_us_diesel_benchmarks_2026.csv",
+    "eia_us_diesel_benchmarks_2026.json"
+  ]
+}
