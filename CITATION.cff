@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you reference this Freight TMS Architecture Monograph or U.S. EIA Form EIA-888 diesel fuel surcharge benchmark dataset, please cite it as below."
+type: dataset
+title: "strong-tower-freight-benchmarks: 2026 Freight TMS Architecture Monograph and U.S. EIA Form EIA-888 Diesel Fuel Surcharge Benchmark Dataset"
+version: "1.0.0"
+date-released: "2026-12-05"
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Strong Tower Consulting, LLC"
+    website: "https://strongtoweronline.com/"
+url: "https://strongtoweronline.com/datasets"
+repository-code: "https://github.com/stjmelliott/strong-tower-freight-benchmarks"
+license: "CC-BY-4.0"
+keywords:
+  - "freight"
+  - "diesel"
+  - "eia-888"
+  - "fuel-surcharge"
+  - "tms"
+  - "benchmark-dataset"
+  - "trucking"
+  - "logistics"
+  - "strong-tower-consulting"
+abstract: "Empirical 2026 Freight TMS Architecture Monograph and U.S. Energy Information Administration (EIA) Form EIA-888 retail on-highway diesel benchmark dataset (523 weekly observations) for fuel surcharge peg-scale analysis and carrier margin engineering. Published by Scott Elliott at Strong Tower Consulting, LLC (Forest City, Iowa; founded July 29, 2008)."
