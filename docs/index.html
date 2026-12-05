@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 EIA Form EIA-888 Freight Diesel Benchmarks &amp; TMS Monograph | Strong Tower Consulting, LLC</title>
+  <meta name="description" content="523 authentic weekly U.S. On-Highway Diesel observations across 11 EIA geographies (Dec 8, 2025 – Nov 30, 2026) and the 9-page 2026 Freight TMS Architecture Monograph by Strong Tower Consulting, LLC.">
+  <link rel="canonical" href="https://strongtoweronline.com/datasets">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="2026 EIA Form EIA-888 Freight Diesel Benchmarks &amp; 9-Page TMS Monograph">
+  <meta property="og:description" content="523 verified weekly U.S. EIA diesel observations, regional basis-spread analytics, and 9-page Freight TMS Architecture Monograph published by Strong Tower Consulting, LLC.">
+  <meta property="og:url" content="https://stjmelliott.github.io/strong-tower-freight-benchmarks/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Strong Tower Consulting 2026 U.S. EIA Form EIA-888 On-Highway Diesel Freight Benchmarks",
+    "description": "523 verified weekly retail on-highway diesel fuel price observations across 11 U.S. EIA PADD geographies (Dec 8, 2025 to Nov 30, 2026; EIA Release Date Dec 1, 2026) accompanied by the 9-page 2026 Freight TMS Architecture Monograph.",
+    "url": "https://strongtoweronline.com/datasets",
+    "sameAs": [
+      "https://github.com/stjmelliott/strong-tower-freight-benchmarks",
+      "https://stjmelliott.github.io/strong-tower-freight-benchmarks/"
+    ],
+    "version": "1.0.0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "temporalCoverage": "2025-12-08/2026-11-30",
+    "spatialCoverage": "United States (11 EIA PADD Regions)",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Elliott",
+      "jobTitle": "Founder & Principal Systems Architect",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Strong Tower Consulting, LLC",
+        "url": "https://strongtoweronline.com/"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Strong Tower Consulting, LLC",
+      "url": "https://strongtoweronline.com/"
+    },
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://raw.githubusercontent.com/stjmelliott/strong-tower-freight-benchmarks/main/eia_us_diesel_benchmarks_2026.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://raw.githubusercontent.com/stjmelliott/strong-tower-freight-benchmarks/main/eia_us_diesel_benchmarks_2026.json"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://strongtoweronline.com/datasets/Strong-Tower-Consulting-2026-Freight-TMS-Architecture-Monograph.pdf"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --void: #0c0709;
+      --panel: #150b0f;
+      --panel-2: #1e1116;
+      --line: rgba(255, 236, 240, 0.1);
+      --line-2: rgba(255, 236, 240, 0.18);
+      --maroon: #7a1f2e;
+      --maroon-deep: #4e1019;
+      --maroon-bright: #9e2b40;
+      --line-accent: rgba(178, 70, 90, 0.55);
+      --ink: #f6eff0;
+      --ink-2: #d6cacd;
+      --muted: #a3959a;
+      --accent: #c97483;
+      --sage: #6ee7a0;
+      --amber: #f5c36c;
+      --sans: "Manrope", "Segoe UI", system-ui, -apple-system, sans-serif;
+      --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(1200px 620px at 18% -12%, rgba(122, 31, 46, 0.36), transparent 62%), var(--void);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--ink); text-decoration: underline; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    header.topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(12, 7, 9, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--ink);
+      font-weight: 700;
+    }
+    .brand:hover { text-decoration: none; }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, var(--maroon-bright), var(--maroon-deep));
+      border: 1px solid var(--line-accent);
+      display: grid;
+      place-items: center;
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+    .nav a { color: var(--ink-2); }
+    .nav a:hover { color: var(--ink); }
+    .hero {
+      padding: 64px 0 44px;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--mono);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: rgba(122, 31, 46, 0.24);
+      border: 1px solid var(--line-accent);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(2rem, 4.3vw, 3.1rem);
+      line-height: 1.13;
+      letter-spacing: -0.025em;
+    }
+    .lead {
+      max-width: 820px;
+      font-size: 1.08rem;
+      color: var(--ink-2);
+      margin: 0 0 28px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid var(--line-2);
+      background: var(--panel-2);
+      color: var(--ink);
+    }
+    .btn:hover { background: #29161d; border-color: var(--line-accent); text-decoration: none; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--maroon-bright), var(--maroon));
+      border-color: var(--line-accent);
+      color: #fff;
+    }
+    .btn-primary:hover { background: linear-gradient(135deg, #b3334a, var(--maroon-bright)); color: #fff; }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+      gap: 14px;
+    }
+    .kpi {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+    .kpi .k { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    .kpi .v { font-size: 1.55rem; font-weight: 800; margin: 4px 0; color: var(--ink); }
+    .kpi .s { font-size: 12.5px; color: var(--ink-2); }
+    section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+    h2 { margin: 0 0 12px; font-size: clamp(1.45rem, 2.5vw, 1.95rem); letter-spacing: -0.02em; }
+    .section-intro { color: var(--ink-2); max-width: 820px; margin: 0 0 24px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    label.field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    label.field select, label.field input {
+      background: #090507;
+      border: 1px solid var(--line-2);
+      border-radius: 8px;
+      padding: 9px 10px;
+      color: var(--ink);
+      font-family: var(--mono);
+      font-size: 14px;
+    }
+    .result-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 12px;
+    }
+    .res-box {
+      background: var(--panel-2);
+      border: 1px solid var(--line-accent);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .res-box .k { font-family: var(--mono); font-size: 11px; color: var(--muted); text-transform: uppercase; }
+    .res-box .v { font-family: var(--mono); font-size: 1.3rem; font-weight: 700; color: var(--ink); margin-top: 4px; }
+    .res-box .d { font-size: 12px; color: var(--ink-2); margin-top: 4px; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid var(--line); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--panel);
+      font-size: 13.5px;
+      min-width: 780px;
+    }
+    th, td {
+      padding: 11px 13px;
+      border-bottom: 1px solid var(--line);
+      text-align: right;
+      white-space: nowrap;
+    }
+    th:first-child, td:first-child, th:nth-child(2), td:nth-child(2) { text-align: left; }
+    th {
+      background: var(--panel-2);
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      cursor: pointer;
+    }
+    tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: rgba(122, 31, 46, 0.14); }
+    .pill {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: rgba(122, 31, 46, 0.25);
+      border: 1px solid rgba(178, 70, 90, 0.35);
+      color: var(--ink);
+    }
+    .bar-row { margin: 12px 0; }
+    .bar-meta { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 13px; margin-bottom: 5px; }
+    .bar-track { height: 12px; background: #090507; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, var(--maroon), var(--maroon-bright)); }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; }
+    pre {
+      margin: 0;
+      padding: 16px;
+      background: #090507;
+      border: 1px solid var(--line-2);
+      border-radius: 10px;
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      color: #f3e8ea;
+    }
+    footer { padding: 38px 0 56px; font-size: 13.5px; color: var(--muted); }
+    .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-bottom: 22px; }
+    .footer-grid h4 { margin: 0 0 8px; color: var(--ink); font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.06em; }
+    .footer-grid ul { list-style: none; padding: 0; margin: 0; }
+    .footer-grid li { margin: 5px 0; }
+    .sage { color: var(--sage); }
+    .amber { color: var(--amber); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="https://strongtoweronline.com/">
+        <span class="brand-mark">STC</span>
+        <span>Strong Tower Consulting, LLC · 2026 Freight Benchmarks</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#explorer">FSC Cap-Loss Explorer</a>
+        <a href="#regions">11 EIA Geographies</a>
+        <a href="#monograph">9-Page Monograph</a>
+        <a href="https://strongtoweronline.com/datasets">Canonical Dataset Hub</a>
+        <a href="https://strongtoweronline.com/">strongtoweronline.com</a>
+        <a href="https://github.com/stjmelliott/strong-tower-freight-benchmarks">GitHub Repo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">CC-BY-4.0 · U.S. EIA Form EIA-888 (Release Dec 1, 2026) · 523 Verified Observations</div>
+        <h1>2026 EIA Form EIA-888 Diesel Benchmarks &amp; 9-Page Freight TMS Monograph</h1>
+        <p class="lead">
+          Open empirical benchmark dataset (<strong>523 authentic weekly observations</strong> across 11 U.S. EIA PADD geographies, Dec 8, 2025 – Nov 30, 2026) paired with the
+          <strong>9-page 2026 Freight TMS Architecture Monograph</strong> authored by Scott Elliott at
+          <a href="https://strongtoweronline.com/"><strong>Strong Tower Consulting, LLC</strong></a> (Forest City, Iowa · Est. 2008). Zero synthetic data.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://strongtoweronline.com/datasets/Strong-Tower-Consulting-2026-Freight-TMS-Architecture-Monograph.pdf">Download 9-Page Monograph PDF →</a>
+          <a class="btn" href="https://strongtoweronline.com/datasets">Canonical Dataset Hub (strongtoweronline.com/datasets)</a>
+          <a class="btn" href="https://raw.githubusercontent.com/stjmelliott/strong-tower-freight-benchmarks/main/eia_us_diesel_benchmarks_2026.csv">Raw CSV (523 Rows)</a>
+          <a class="btn" href="https://raw.githubusercontent.com/stjmelliott/strong-tower-freight-benchmarks/main/eia_us_diesel_benchmarks_2026.json">Raw JSON</a>
+        </div>
+        <div class="kpi-grid">
+          <div class="kpi">
+            <div class="k">U.S. 52-Week Swing</div>
+            <div class="v">+$3.070/gal</div>
+            <div class="s">$3.459 (Jan 12) → $6.529 (Sep 21) · +88.8%</div>
+          </div>
+          <div class="kpi">
+            <div class="k">California Peak</div>
+            <div class="v">$8.246/gal</div>
+            <div class="s">Sep 21, 2026 · 39 weeks ≥ $6.00 · 8 weeks ≥ $8.00</div>
+          </div>
+          <div class="kpi">
+            <div class="k">Single-Week Shock</div>
+            <div class="v">+$0.962/gal</div>
+            <div class="s">March 9, 2026 U.S. (+24.7%) · CA +$1.106/gal</div>
+          </div>
+          <div class="kpi">
+            <div class="k">Peak CA–Gulf Spread</div>
+            <div class="v">$2.339/gal</div>
+            <div class="s">Oct 19, 2026 ($8.242 vs. $5.903) · Mean $1.855/gal</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="explorer">
+      <div class="wrap">
+        <h2>Interactive 2026 Regional FSC Cap-Loss &amp; Basis-Spread Explorer</h2>
+        <p class="section-intro">
+          Quantify real revenue leakage caused by legacy <code>$5.00</code> or <code>$6.00/gal</code> fuel surcharge tariff caps and single-national indexing using verified 2026 EIA Form EIA-888 regional peaks and averages.
+        </p>
+        <div class="card">
+          <div class="controls">
+            <label class="field">EIA Geography
+              <select id="sel-region"></select>
+            </label>
+            <label class="field">Price Basis (2026 EIA)
+              <select id="sel-metric">
+                <option value="max">52-Week Peak</option>
+                <option value="latest" selected>Latest (Nov 30, 2026)</option>
+                <option value="mean">52-Week Mean</option>
+              </select>
+            </label>
+            <label class="field">Base Peg ($/gal)
+              <input id="in-peg" type="number" step="0.05" value="1.20">
+            </label>
+            <label class="field">Fleet MPG
+              <input id="in-mpg" type="number" step="0.1" value="6.0">
+            </label>
+            <label class="field">Legacy Cap ($/gal)
+              <input id="in-cap" type="number" step="0.25" value="5.00">
+            </label>
+            <label class="field">Load Miles
+              <input id="in-miles" type="number" step="50" value="1000">
+            </label>
+          </div>
+          <div class="result-grid">
+            <div class="res-box">
+              <div class="k">Selected EIA Price</div>
+              <div class="v" id="out-price">$5.474</div>
+              <div class="d" id="out-price-note">U.S. National · Nov 30, 2026</div>
+            </div>
+            <div class="res-box">
+              <div class="k">Uncapped FSC / Mile</div>
+              <div class="v" id="out-uncapped">$0.712</div>
+              <div class="d" id="out-uncapped-load">$712.33 per 1,000 mi</div>
+            </div>
+            <div class="res-box">
+              <div class="k">Cap Revenue Leakage</div>
+              <div class="v amber" id="out-leak">$0.079/mi</div>
+              <div class="d" id="out-leak-load">$79.00 lost on load</div>
+            </div>
+            <div class="res-box">
+              <div class="k">Spread vs. U.S. National</div>
+              <div class="v" id="out-spread">$0.000/gal</div>
+              <div class="d" id="out-spread-mi">$0.000/mi basis variance</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="regions">
+      <div class="wrap">
+        <h2>Verified 11-Geography EIA Form EIA-888 Summary Table</h2>
+        <p class="section-intro">
+          Every figure is programmatically extracted from the U.S. EIA <em>Gasoline and Diesel Fuel Update</em> (Release Date December 1, 2026; cross-validated to <code>$0.000/gal</code>). Note: <em>West Coast less California</em> (<code>PADD5_EX_CA</code>) contains the 3 latest-release weeks (<code>2026-11-16</code> through <code>2026-11-30</code>; <code>10 × 52 + 3 = 523 rows</code>). Click any column header to sort.
+        </p>
+        <div class="table-wrap">
+          <table id="region-table">
+            <thead>
+              <tr>
+                <th data-sort="name">EIA Region</th>
+                <th data-sort="padd">PADD</th>
+                <th data-sort="n">Rows</th>
+                <th data-sort="min">52w Min</th>
+                <th data-sort="max">52w Peak</th>
+                <th data-sort="mean">52w Mean</th>
+                <th data-sort="latest">Nov 30, 2026</th>
+                <th data-sort="w5">Wks ≥ $5</th>
+                <th data-sort="w6">Wks ≥ $6</th>
+                <th data-sort="shock">Max 1w Shock</th>
+              </tr>
+            </thead>
+            <tbody id="region-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="monograph">
+      <div class="wrap">
+        <h2>9-Page 2026 Freight TMS Architecture Monograph &amp; Pump Breakdown</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Monograph Scope (9 Pages · PDF &amp; Markdown)</h3>
+            <p style="color:var(--ink-2)">
+              Published by <a href="https://strongtoweronline.com/">Strong Tower Consulting, LLC</a> as an open technical reference for carrier CIOs, brokerage principals, and logistics engineering leaders:
+            </p>
+            <ul style="color:var(--ink-2); padding-left: 18px;">
+              <li>Legacy TMS Stabilization vs. Rip-and-Replace Economics</li>
+              <li>ANSI X12 EDI 204 / 990 / 214 / 210 / 997 Governance</li>
+              <li>2026 Empirical EIA Form EIA-888 Fuel Surcharge Indexing</li>
+              <li>ANSI SQL Lane Margin, Detention Leakage &amp; Settlement Audits</li>
+              <li>Carrier &amp; Brokerage M&amp;A Technology Due Diligence</li>
+            </ul>
+            <div class="cta-row" style="margin-top: 18px; margin-bottom: 0;">
+              <a class="btn btn-primary" href="https://strongtoweronline.com/datasets/Strong-Tower-Consulting-2026-Freight-TMS-Architecture-Monograph.pdf">Read 9-Page PDF</a>
+              <a class="btn" href="https://strongtoweronline.com/calculators/eia-diesel-fuel-surcharge-index">Live EIA FSC Tool</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Sep 2026 Retail Diesel Components ($6.29/gal)</h3>
+            <p style="color:var(--ink-2); font-size:0.93rem;">
+              Verbatim U.S. EIA <em>What we pay for in a gallon of Diesel</em> (Release Dec 1, 2026). Crude-only benchmarks miss 64% of pump price structure.
+            </p>
+            <div class="bar-row">
+              <div class="bar-meta"><span>Refining</span><span>44%</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:44%"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-meta"><span>Crude Oil</span><span>36%</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:36%"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-meta"><span>Distribution &amp; Marketing</span><span>10%</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:10%"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-meta"><span>Federal &amp; State Taxes</span><span>10%</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:10%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 18px;">
+          <h3 style="margin-top:0;">BibTeX Citation</h3>
+<pre><code>@dataset{elliott2026eia_diesel_benchmarks,
+  author       = {Elliott, Scott},
+  title        = {2026 Freight TMS Architecture Monograph and U.S. On-Highway Diesel Fuel Price Benchmarks (2025--2026)},
+  publisher    = {Strong Tower Consulting, LLC},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  url          = {https://strongtoweronline.com/datasets},
+  note         = {523 weekly observations parsed from U.S. EIA Form EIA-888 (Release Date December 1, 2026)}
+}</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h4>Publisher &amp; Entity Disclosure</h4>
+          <p>
+            Curated schema, SQL patterns &amp; 9-page monograph: <strong>CC-BY-4.0</strong> © 2026 <a href="https://strongtoweronline.com/">Strong Tower Consulting, LLC</a> (Forest City, Iowa · Est. 2008, more than 18 years). Raw EIA Form EIA-888 series: U.S. Federal Public Domain (17 U.S.C. § 105).
+          </p>
+          <p>
+            Strong Tower Consulting, LLC and <a class="sage" href="https://exspeedite.com/">Exspeedite</a> LLC are separate legal entities under common ownership (separate EINs). Consulting is vendor-neutral.
+          </p>
+        </div>
+        <div>
+          <h4>Strong Tower Consulting Resources</h4>
+          <ul>
+            <li><a href="https://strongtoweronline.com/">Strong Tower Consulting Homepage</a></li>
+            <li><a href="https://strongtoweronline.com/datasets">Canonical Datasets &amp; Monograph Hub</a></li>
+            <li><a href="https://strongtoweronline.com/calculators/eia-diesel-fuel-surcharge-index">Live EIA Diesel FSC Calculator</a></li>
+            <li><a href="https://strongtoweronline.com/calculators/edi-204-214-210-validator">Live ANSI X12 EDI Validator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Repositories &amp; Companion Docs</h4>
+          <ul>
+            <li><a href="https://github.com/stjmelliott/strong-tower-freight-benchmarks">Benchmarks GitHub Repo (v1.0.0)</a></li>
+            <li><a href="https://stjmelliott.github.io/stc-freight-tools/">stc-freight-tools Documentation</a></li>
+            <li><a href="https://github.com/stjmelliott/stc-freight-tools">stc-freight-tools GitHub Repo</a></li>
+            <li><a href="https://github.com/stjmelliott">Scott Elliott GitHub Profile</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const REGIONS = [
+        { name: 'U.S. National', padd: 'US', n: 52, min: 3.459, minDate: '2026-01-12', max: 6.529, maxDate: '2026-09-21', mean: 5.082, latest: 5.474, w5: 34, w6: 9, shock: 0.962 },
+        { name: 'East Coast', padd: 'PADD1', n: 52, min: 3.613, minDate: '2026-01-12', max: 6.268, maxDate: '2026-09-21', mean: 5.049, latest: 5.449, w5: 34, w6: 5, shock: 0.977 },
+        { name: 'New England', padd: 'PADD1A', n: 52, min: 4.007, minDate: '2026-01-19', max: 6.517, maxDate: '2026-09-21', mean: 5.406, latest: 5.868, w5: 38, w6: 12, shock: 0.656 },
+        { name: 'Central Atlantic', padd: 'PADD1B', n: 52, min: 3.843, minDate: '2026-01-19', max: 6.546, maxDate: '2026-09-21', mean: 5.382, latest: 5.945, w5: 38, w6: 12, shock: 0.818 },
+        { name: 'Lower Atlantic', padd: 'PADD1C', n: 52, min: 3.484, minDate: '2026-01-12', max: 6.139, maxDate: '2026-09-21', mean: 4.889, latest: 5.223, w5: 32, w6: 2, shock: 1.072 },
+        { name: 'Midwest', padd: 'PADD2', n: 52, min: 3.365, minDate: '2026-01-12', max: 6.680, maxDate: '2026-09-21', mean: 5.041, latest: 5.388, w5: 32, w6: 9, shock: 0.913 },
+        { name: 'Gulf Coast', padd: 'PADD3', n: 52, min: 3.160, minDate: '2026-01-12', max: 6.177, maxDate: '2026-09-21', mean: 4.755, latest: 5.104, w5: 29, w6: 2, shock: 1.029 },
+        { name: 'Rocky Mountain', padd: 'PADD4', n: 52, min: 3.185, minDate: '2026-01-12', max: 6.521, maxDate: '2026-10-26', mean: 4.972, latest: 5.528, w5: 32, w6: 10, shock: 0.660 },
+        { name: 'West Coast', padd: 'PADD5', n: 52, min: 4.110, minDate: '2026-01-12', max: 7.456, maxDate: '2026-09-21', mean: 5.969, latest: 6.501, w5: 39, w6: 32, shock: 1.022 },
+        { name: 'West Coast less California', padd: 'PADD5_EX_CA', n: 3, min: null, minDate: null, max: null, maxDate: null, mean: null, latest: 5.910, w5: null, w6: null, shock: null },
+        { name: 'California', padd: 'CA', n: 52, min: 4.613, minDate: '2026-01-12', max: 8.246, maxDate: '2026-09-21', mean: 6.609, latest: 7.184, w5: 39, w6: 39, shock: 1.106 }
+      ];
+
+      const us = REGIONS[0];
+      const sel = document.getElementById('sel-region');
+      REGIONS.forEach(function (r, idx) {
+        const opt = document.createElement('option');
+        opt.value = String(idx);
+        opt.textContent = r.name + ' (' + r.padd + ')';
+        if (r.padd === 'CA') opt.selected = true;
+        sel.appendChild(opt);
+      });
+
+      function fmtMoney(v) { return v == null ? '—' : '$' + v.toFixed(3); }
+      function fmtInt(v) { return v == null ? '—' : String(v); }
+
+      let sortKey = 'latest';
+      let sortDir = -1;
+
+      function renderTable() {
+        const rows = REGIONS.slice().sort(function (a, b) {
+          const av = a[sortKey];
+          const bv = b[sortKey];
+          if (av == null && bv == null) return 0;
+          if (av == null) return 1;
+          if (bv == null) return -1;
+          if (typeof av === 'string') return av.localeCompare(bv) * sortDir;
+          return (av - bv) * sortDir;
+        });
+        const tbody = document.getElementById('region-tbody');
+        tbody.innerHTML = rows.map(function (r) {
+          return '<tr>' +
+            '<td><strong>' + r.name + '</strong></td>' +
+            '<td><span class="pill">' + r.padd + '</span></td>' +
+            '<td>' + r.n + '</td>' +
+            '<td>' + fmtMoney(r.min) + '</td>' +
+            '<td>' + fmtMoney(r.max) + '</td>' +
+            '<td>' + fmtMoney(r.mean) + '</td>' +
+            '<td><strong>' + fmtMoney(r.latest) + '</strong></td>' +
+            '<td>' + fmtInt(r.w5) + '</td>' +
+            '<td>' + fmtInt(r.w6) + '</td>' +
+            '<td>' + (r.shock == null ? '—' : '+$' + r.shock.toFixed(3)) + '</td>' +
+          '</tr>';
+        }).join('');
+      }
+
+      document.querySelectorAll('#region-table th[data-sort]').forEach(function (th) {
+        th.addEventListener('click', function () {
+          const k = th.dataset.sort;
+          if (sortKey === k) sortDir *= -1;
+          else { sortKey = k; sortDir = k === 'name' || k === 'padd' ? 1 : -1; }
+          renderTable();
+        });
+      });
+
+      function updateExplorer() {
+        const r = REGIONS[parseInt(sel.value, 10) || 0];
+        const metric = document.getElementById('sel-metric').value;
+        const peg = parseFloat(document.getElementById('in-peg').value) || 1.2;
+        const mpg = Math.max(1, parseFloat(document.getElementById('in-mpg').value) || 6.0);
+        const cap = parseFloat(document.getElementById('in-cap').value) || 5.0;
+        const miles = Math.max(0, parseFloat(document.getElementById('in-miles').value) || 1000);
+
+        const price = r[metric] != null ? r[metric] : r.latest;
+        const usPrice = us[metric] != null ? us[metric] : us.latest;
+        const labelMap = { max: '52-Week Peak', latest: 'Latest (Nov 30, 2026)', mean: '52-Week Mean' };
+        const usedLabel = r[metric] != null ? labelMap[metric] : 'Latest (Nov 30, 2026 — n=3 series)';
+
+        const uncappedCpm = Math.max(0, (price - peg) / mpg);
+        const cappedCpm = Math.max(0, (Math.min(price, cap) - peg) / mpg);
+        const leakCpm = Math.max(0, uncappedCpm - cappedCpm);
+        const spreadGal = price - usPrice;
+        const spreadCpm = spreadGal / mpg;
+
+        document.getElementById('out-price').textContent = '$' + price.toFixed(3) + '/gal';
+        document.getElementById('out-price-note').textContent = r.name + ' · ' + usedLabel;
+        document.getElementById('out-uncapped').textContent = '$' + uncappedCpm.toFixed(3) + '/mi';
+        document.getElementById('out-uncapped-load').textContent = '$' + (uncappedCpm * miles).toFixed(2) + ' per ' + miles.toLocaleString() + ' mi';
+        document.getElementById('out-leak').textContent = '$' + leakCpm.toFixed(3) + '/mi';
+        document.getElementById('out-leak-load').textContent = '$' + (leakCpm * miles).toFixed(2) + ' lost under $' + cap.toFixed(2) + ' cap';
+        document.getElementById('out-spread').textContent = (spreadGal >= 0 ? '+$' : '-$') + Math.abs(spreadGal).toFixed(3) + '/gal';
+        document.getElementById('out-spread-mi').textContent = (spreadCpm >= 0 ? '+$' : '-$') + Math.abs(spreadCpm).toFixed(3) + '/mi basis variance';
+      }
+
+      ['sel-region', 'sel-metric', 'in-peg', 'in-mpg', 'in-cap', 'in-miles'].forEach(function (id) {
+        document.getElementById(id).addEventListener('input', updateExplorer);
+        document.getElementById(id).addEventListener('change', updateExplorer);
+      });
+
+      renderTable();
+      updateExplorer();
+    })();
+  </script>
+</body>
+</html>
