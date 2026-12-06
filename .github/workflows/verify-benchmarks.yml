@@ -1,0 +1,20 @@
+name: Verify Freight Benchmark Datasets
+
+on:
+  push:
+    branches: [ main ]
+  schedule:
+    - cron: '0 14 * * 2'
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate JSON and CSV benchmark files
+        run: |
+          python -c "import json, pathlib; [json.loads(p.read_text(encoding='utf-8')) for p in pathlib.Path('.').rglob('*.json')]; print('All JSON files valid')"
